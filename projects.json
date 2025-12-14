@@ -1,42 +1,82 @@
 [
     {
-        "title": "asdasdasdasdasdasdasd",
-        "description": "asdasdsadasdasdasdasd",
-        "image": "https://via.placeholder.com/600x350?text=Smarty",
+        "title": "Scool Data",
+        "description": "Sitio educativo",
+        "image": "https://res.cloudinary.com/dabnna0r3/image/upload/v1755488531/scooldata_screen_yoxprm.png",
         "category": "web-app",
         "tech": [
             "React",
-            "Node",
-            "MongoDB",
-            "Socket.IO"
+            "PHP",
+            "MySQL",
+            "Bootstrap",
+            "HTML5"
         ],
-        "demo": "adsadsadsadsd",
+        "demo": "https://scooldata.com/",
         "github": ""
     },
     {
-        "title": "asdasdasdasdasd",
-        "description": "adasdsadsad",
-        "image": "https://via.placeholder.com/600x350?text=Consorva360",
+        "title": "UVI RRHH",
+        "description": "Agencia RRHH",
+        "image": "https://res.cloudinary.com/dabnna0r3/image/upload/v1755489114/uvi_rrhh_screen_hqt6ia.png",
         "category": "web-app",
         "tech": [
             "React",
-            "Express",
-            "MongoDB"
+            "PHP",
+            "MySQL",
+            "Bootstrap",
+            "HTML5"
         ],
-        "demo": "https://consorva360.com",
+        "demo": "https://bailador93-web-design-uvirrhh.vercel.app/",
         "github": ""
     },
     {
-        "title": "asasdasdasdasdasddsa",
-        "description": "asdsadasd",
-        "image": "https://via.placeholder.com/600x350?text=API+Backend",
-        "category": "backend",
+        "title": "Casa de Tattoo",
+        "description": "Maquetado para estudio de Tattoo",
+        "image": "https://res.cloudinary.com/dabnna0r3/image/upload/v1755488735/tattooStudio_screen_aqpq0t.png",
+        "category": "landing",
         "tech": [
-            "Node",
-            "MongoDB",
-            "JWT"
+            "HTML5"
+        ],
+        "demo": "https://bailador93-web-design-tattoo.vercel.app/",
+        "github": ""
+    },
+    {
+        "title": "E-commerce de florería",
+        "description": "Maquetado para un e-commerce",
+        "image": "https://res.cloudinary.com/dabnna0r3/image/upload/v1755489432/flowers_ecommerce_screen_twocgj.png",
+        "category": "landing",
+        "tech": [
+            "React",
+            "Bootstrap",
+            "HTML5"
+        ],
+        "demo": "https://bailador93-web-design-ecommerce-flower.vercel.app/",
+        "github": ""
+    },
+    {
+        "title": "Sistema Inmobiliario",
+        "description": "Sistema para agencia inmobiliaria",
+        "image": "https://res.cloudinary.com/dabnna0r3/image/upload/v1755489537/dario_gil_inmobiliaria_screen_d76rog.png",
+        "category": "web-app",
+        "tech": [
+            "React",
+            "PHP",
+            "MySQL",
+            "Bootstrap",
+            "HTML5"
         ],
         "demo": "",
-        "github": "https://github.com/"
+        "github": ""
+    },
+    {
+        "title": "Casa de videovigilancia",
+        "description": "Maquetado para casa de videovigilancia",
+        "image": "https://res.cloudinary.com/dabnna0r3/image/upload/v1755488983/casa_vigilancia_n2xgdo.png",
+        "category": "landing",
+        "tech": [
+            "HTML5"
+        ],
+        "demo": "https://bailador93-web-design-vigilance.vercel.app/",
+        "github": ""
     }
 ]
