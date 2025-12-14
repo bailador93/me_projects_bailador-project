@@ -1,0 +1,42 @@
+[
+    {
+        "title": "asdasdasdasdasdasdasd",
+        "description": "asdasdsadasdasdasdasd",
+        "image": "https://via.placeholder.com/600x350?text=Smarty",
+        "category": "web-app",
+        "tech": [
+            "React",
+            "Node",
+            "MongoDB",
+            "Socket.IO"
+        ],
+        "demo": "adsadsadsadsd",
+        "github": ""
+    },
+    {
+        "title": "asdasdasdasdasd",
+        "description": "adasdsadsad",
+        "image": "https://via.placeholder.com/600x350?text=Consorva360",
+        "category": "web-app",
+        "tech": [
+            "React",
+            "Express",
+            "MongoDB"
+        ],
+        "demo": "https://consorva360.com",
+        "github": ""
+    },
+    {
+        "title": "asasdasdasdasdasddsa",
+        "description": "asdsadasd",
+        "image": "https://via.placeholder.com/600x350?text=API+Backend",
+        "category": "backend",
+        "tech": [
+            "Node",
+            "MongoDB",
+            "JWT"
+        ],
+        "demo": "",
+        "github": "https://github.com/"
+    }
+]
